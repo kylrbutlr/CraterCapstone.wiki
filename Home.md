@@ -1,5 +1,5 @@
-# Welcome to CraterBoi
-CraterBoi is a tool for finding the footprint of irregularly shaped celestial objects
+# Visualizing Footprints
+This is a tool for finding the footprint of irregularly shaped celestial objects.
 
 ## Usage
 To call the program from the command-line of a bash script use this command
@@ -26,4 +26,17 @@ Here is a sample output:
 -0.15673788780499937,0.49324990995005624,1.2782535741095418,-0.2431316284219842,0.4890925747841579,1.3967392873833244
 ```
 
+## Scripts
+
+### System Overview
+
+### Spice
+
+### Util
+
+### Geometry
+
+### Boundary
+
+### CLI
 
