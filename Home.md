@@ -30,13 +30,15 @@ Here is a sample output:
 
 ### System Overview
 
+insert system diagram
+
 ### Spice
-
+This script declares the Spice function wrappers that are used in the project. The functions in this script are renamed in order to improve readability.
 ### Util
-
+This script provides utility functions to assist in miscellaneous tasks in the project. 
 ### Geometry
-
+This script executes the ray intercept functionality. Only instruments with rectangular field of views are implemented.
 ### Boundary
-
+This script constructs the footprint when given a set of ray intercepts. In order to improve accuracy at the cost of run time efficiency, change the alpha value. 
 ### CLI
-
+This script formats the command line interface of the program.
