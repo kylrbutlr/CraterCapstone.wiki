@@ -6,7 +6,7 @@ To call the program from the command-line of a bash script use this command
 ```
 python CLI.py --kernel_path=<spice_kernel> --lbl_path=<image_lbl_file> --observing_body=<spacecraft> --target_body=<target_body_name> --target_body_frame=<Target_Reference_Frame> --file_name=<Output_file_name>
 ```
-The output file will be of a csv file which is simply a txt file except that all data members will be comma separated.
+The output file will be of a csv file which is simply a txt file except that all data members will be comma separated. The numbers represent latitude/longitude coordinates of the image footprint on the asteroid.
 Here is a sample output:
 ```
 -2.2340040825904297,-1.2131569590397908,0.20181703414737676,-2.208470929212443,-1.238154617410746,0.1561554069037831
