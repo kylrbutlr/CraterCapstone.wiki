@@ -47,30 +47,37 @@ python CLI.py --kernel_path=<spice_kernel_path> --lbl_path=<image_lbl_file>
 
 ##### kernel_path
 This is the file path of the Spice meta-kernel. 
+
 Ex: ..\ROS_OPS.TM
 
 ##### lbl_path
 This is the file path of the label file associated with the image taken by the spacecraft.
+
 Ex: ..\ros_cam1_20150408t061457.LBL
 
 ##### observing_body
 This is the spacecraft or instrument name that took the image. This should be the name of the spacecraft that is defined in the spice kernels.
 
 Ex. ROS_NAVCAM-A
+
 ##### target_body
 This is the body that the instrument is taking pictures of. This should be the name of the body that is defined in the spice kernels.
+
 Ex. 67P/C-G
 
 ##### target_body_reference_frame
 This is the reference frame of the target body. This should be the name of the frame that is defined in the spice kernels.
+
 Ex. 67P/C-G_CK
 
 ##### sample_size_scalar
 This is the value that will be multiplied by the size of the image file. The default value is 5.
+
 Ex. 7
 
 ##### boundary_alpha_value
 This is the alpha value that is used to construct the footprint from the ray intercept points. The lower the value, the more accurate the footprint will be, at the cost of run time efficiency. The default value of this is .15.
+
 Ex. .35
 
 ##### file_location
@@ -79,6 +86,7 @@ Ex. ..\Output\
 
 ##### file_name
 This is the name of the output csv file containing the poly-line that describes the footprint.
+
 Ex. output123
 
 
