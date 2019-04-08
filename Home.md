@@ -58,7 +58,7 @@ NOTE: The new lines are only included for readability. It is not include in actu
 
 ###System Overview
 
-
+![System Diagram](https://user-images.githubusercontent.com/21960860/55708490-edbe0600-599a-11e9-8a49-c0adfced004e.jpg)
 
 ### Spice
 This script declares the Spice function wrappers that are used in the project. The functions in this script are renamed in order to improve readability.
