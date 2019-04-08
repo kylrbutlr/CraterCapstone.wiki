@@ -56,6 +56,10 @@ NOTE: The new lines are only included for readability. It is not include in actu
 
 ## Scripts
 
+###System Overview
+
+
+
 ### Spice
 This script declares the Spice function wrappers that are used in the project. The functions in this script are renamed in order to improve readability.
 ### Util
