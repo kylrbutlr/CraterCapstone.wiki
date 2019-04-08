@@ -56,7 +56,7 @@ NOTE: The new lines are only included for readability. It is not include in actu
 
 ## Scripts
 
-###System Overview
+### System Overview
 
 ![System Diagram](https://user-images.githubusercontent.com/21960860/55708490-edbe0600-599a-11e9-8a49-c0adfced004e.jpg)
 
