@@ -34,10 +34,11 @@ pip install enum
 
 To call the program from the command-line of a bash script use this command
 ```
-python CLI.py --kernel_path=<spice_kernel> --lbl_path=<image_lbl_file> --observing_body=<spacecraft> 
---target_body=<target_body_name> --target_body_frame=<target_reference_frame>
---sample_size_scalar=<sample_size_scalar> --boundary_alpha_value=<boundary_alpha_value>
---file_location =<output_file_path> --file_name=<output_file_name>
+python CLI.py --kernel_path=<spice_kernel_path> --lbl_path=<image_lbl_file>
+--observing_body=<spacecraft> --target_body=<target_body_name> 
+--target_body_frame=<target_reference_frame> --sample_size_scalar=<sample_size_scalar> 
+--boundary_alpha_value=<boundary_alpha_value> --file_location =<output_file_path>
+--file_name=<output_file_name>
 ```
 The output file will be of a csv file which is simply a txt file except that all data members will be comma separated. The numbers represent latitude/longitude coordinates of the image footprint on the asteroid.
 Here is a sample output:
