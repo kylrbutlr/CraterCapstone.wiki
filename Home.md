@@ -32,7 +32,8 @@ pip install enum
 
 ### Usage
 
-To call the program from the command-line of a bash script use this command
+To call the program from the command-line of a bash script use this command.
+
 NOTE: The new lines are only included for readability do not include in actual call
 ```
 python CLI.py --kernel_path=<spice_kernel_path> --lbl_path=<image_lbl_file>
