@@ -42,6 +42,11 @@ python CLI.py --kernel_path=<spice_kernel_path> --lbl_path=<image_lbl_file>
 --boundary_alpha_value=<boundary_alpha_value> --file_location =<output_file_path>
 --file_name=<output_file_name>
 ```
+
+#### Inputs
+
+
+#### Output
 The output file will be of a csv file which is simply a txt file except that all data members will be comma separated. The numbers represent latitude/longitude coordinates of the image footprint on the asteroid.
 Here is the first five points of a sample output:
 
