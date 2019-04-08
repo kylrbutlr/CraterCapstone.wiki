@@ -33,6 +33,7 @@ pip install enum
 ### Usage
 
 To call the program from the command-line of a bash script use this command
+NOTE: The new lines are only included for readability do not include in actual call
 ```
 python CLI.py --kernel_path=<spice_kernel_path> --lbl_path=<image_lbl_file>
 --observing_body=<spacecraft> --target_body=<target_body_name> 
@@ -41,10 +42,14 @@ python CLI.py --kernel_path=<spice_kernel_path> --lbl_path=<image_lbl_file>
 --file_name=<output_file_name>
 ```
 The output file will be of a csv file which is simply a txt file except that all data members will be comma separated. The numbers represent latitude/longitude coordinates of the image footprint on the asteroid.
-Here is a sample output:
+Here is the first five points of a sample output:
+NOTE: The new lines are only included for readability. It is not include in actual output
 ```
--1.8327362518869574 -1.459331365020557 -0.23076158687333326,-1.783247584269684 -1.4870922205781625 -0.1634770855841008,
--1.6810440180945718 -1.4652817790899286 -0.12528752227700846,-1.6203105367414006 -1.4354717174434024 -0.20363404810525032
+-1.8327362518869574 -1.459331365020557 -0.23076158687333326,
+-1.783247584269684 -1.4870922205781625 -0.1634770855841008,
+-1.6810440180945718 -1.4652817790899286 -0.12528752227700846,
+-1.6203105367414006 -1.4354717174434024 -0.20363404810525032,
+-1.5036997552646678 -1.449186665917284 -0.2539225945162913
 ```
 
 ## Scripts
