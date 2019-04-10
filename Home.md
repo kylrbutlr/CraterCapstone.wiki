@@ -25,7 +25,7 @@ Install numpy, scipy packages from SciPy - [SciPy installation instructions](htt
 python -m install --user numpy scipy
 ```
 
-or run from the executable which has all the dependencies loaded in already.
+**or run from the executable, cli.exe, which has all the dependencies loaded in already.**
 
 ### Usage
 
