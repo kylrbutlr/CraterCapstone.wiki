@@ -36,7 +36,7 @@ To call the program from the command-line of a bash script use this command.
 
 NOTE: The new lines are only included for readability purposes. Do not include in actual call
 ```
-python CLI.py --kernel_path=<spice_kernel_path> --lbl_path=<image_lbl_file>
+python cli.py --kernel_path=<spice_kernel_path> --lbl_path=<image_lbl_file>
 --observing_body=<spacecraft> --target_body=<target_body_name> 
 --target_body_frame=<target_reference_frame> --sample_size_scalar=<sample_size_scalar> 
 --boundary_alpha_value=<boundary_alpha_value> --file_location =<output_file_path>
