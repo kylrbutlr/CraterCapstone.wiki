@@ -20,19 +20,16 @@ Install SpiceyPy - [SpiceyPy installation instructions](https://github.com/Andre
 pip install spiceypy
 ```
 
-Install numpy, scipy, matplotlib packages from SciPy - [SciPy installation instructions](https://scipy.org/install.html)
+Install numpy, scipy packages from SciPy - [SciPy installation instructions](https://scipy.org/install.html)
 ```
-python -m install --user numpy scipy matplotlib
+python -m install --user numpy scipy
 ```
 
-Install enum - [PyPi installation instructions](https://pypi.org/project/enum/):
-```
-pip install enum
-```
+or run from the executable.
 
 ### Usage
 
-To call the program from the command-line of a bash script use this command.
+To call the program through the script from the command-line of a bash script use this command.
 
 NOTE: The new lines are only included for readability purposes. Do not include in actual call
 ```
